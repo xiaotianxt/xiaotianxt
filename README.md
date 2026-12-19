@@ -34,11 +34,7 @@ I'm currently vibe-coding small Rust tools and AI skills that make local workflo
 ## Latest Blog Posts
 
 <!-- start: feed -->
-- [Toolist](https://xiaotian.dev/develop/toolist/)
-- [我是如何排版课程报告的](https://xiaotian.dev/notes/how-do-i-write-report/)
-- [RAG 高阶技巧](https://xiaotian.dev/notes/rag-advanced-techniques/)
-- [如何拥有免费 ChatGPT 聊天网站（支持 GPT4）](https://xiaotian.dev/notes/how-to-build-free-chatgpt-website-with-gpt4/)
-- [共享 ChatGPT 之必杀技：订阅转换](https://xiaotian.dev/notes/diy-clash-sub-with-chatgpt/)
+- [我是如何排版课程报告的](https://xiaotian.dev/posts/how-do-i-write-report/)
 <!-- end: feed -->
 
 <div align="center">
